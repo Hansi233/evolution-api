@@ -30,6 +30,6 @@ jobs:
           context: .
           push: true
           tags: |
-            ghcr.io/${{ github.repository_owner }}/evolution-api:nolicense
-            ghcr.io/${{ github.repository_owner }}/evolution-api:latest
+            ghcr.io/hansi233/evolution-api:nolicense
+            ghcr.io/hansi233/evolution-api:latest
           platforms: linux/amd64
